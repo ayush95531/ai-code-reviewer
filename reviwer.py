@@ -50,7 +50,7 @@ Rules
 
 
 def get_client():
-    api_key = "AQ.Ab8RN6Ld8luZMbKWpwmI5mIoRDUtYe7n8gPRrIl0oYk-plXzqQ"
+    api_key = "os.getenv("GEMINI_API_KEY")"
 
     if not api_key:
         raise EnvironmentError(
